@@ -62,7 +62,7 @@ export default function IncidentReportModal({ isOpen, onClose, nodeId = "node-1"
     if (!report) return;
     const text = `
 ================================================================================
-KAVACH v3.0 CYBER-PHYSICAL INCIDENT REPORT (CERT-In Directions No. 20(3)/2022 - Annexure I)
+KAVACH v1.0 CYBER-PHYSICAL INCIDENT REPORT (CERT-In Directions No. 20(3)/2022 - Annexure I)
 Report ID: ${report.report_id}
 First Notice (T0): ${report.cert_in_t0 || report.generated_at}
 Dispatch Target: incident@cert-in.org.in (6-Hour Window Remaining: ${remH}:${remM}:${remS})

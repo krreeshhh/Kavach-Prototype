@@ -131,7 +131,7 @@ export default function SettingsPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="rounded-[26px] glass-card p-6 flex flex-col gap-4 border border-black/[0.08] dark:border-white/[0.08] animate-on-scroll [animation:animationIn_0.6s_cubic-bezier(0.16,1,0.3,1)_0.15s_both]">
             <h3 className="text-base font-bold text-zinc-900 dark:text-white font-headline-md">
-              KAVACH v3.0 Edge Appliance Profile
+              KAVACH v1.0 Edge Appliance Profile
             </h3>
             <div className="space-y-3 text-xs">
               <div>

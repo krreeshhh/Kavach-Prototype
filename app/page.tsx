@@ -434,7 +434,7 @@ export default function DashboardPage() {
         </div>
 
         {/* ========================================================================= */}
-        {/* 2B. KAVACH v3.0 CYBER-PHYSICAL VERIFICATION & COMPLIANCE STRIP            */}
+        {/* 2B. KAVACH v1.0 CYBER-PHYSICAL VERIFICATION & COMPLIANCE STRIP            */}
         {/* ========================================================================= */}
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 animate-on-scroll [animation:animationIn_0.6s_cubic-bezier(0.16,1,0.3,1)_0.1s_both]">
           <div className="rounded-2xl glass-card p-3.5 border border-black/[0.08] dark:border-white/[0.08] flex items-center justify-between gap-3">

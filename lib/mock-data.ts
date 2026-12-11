@@ -193,7 +193,7 @@ const mockDevices: Device[] = [
     ip_address: "192.168.4.254",
     mac_address: "DC:A6:32:8F:04:1B",
     hostname: "kavach-cm400x-01",
-    vendor: "KAVACH v3.0",
+    vendor: "KAVACH v1.0",
     model: "CM400x Native-XDP Core (Dual i210-AT)",
     category: "Sentinel Security Appliance",
     location: "Main Panel A2 • Coimbatore Plant",
@@ -337,10 +337,10 @@ const mockDevices: Device[] = [
 const mockAppliances: Appliance[] = [
   {
     id: "kavach-cm400x-01",
-    name: "KAVACH v3.0 Edge Node 1 (Line 1 & 2)",
+    name: "KAVACH v1.0 Edge Node 1 (Line 1 & 2)",
     ip_address: "192.168.4.254",
     status: "online",
-    firmware_version: "v3.0.4-xdp-squashfs",
+    firmware_version: "v1.0.4-xdp-squashfs",
     last_heartbeat: nowIso(-2000),
     telemetry: {
       cpu_percent: 18.4,
@@ -488,7 +488,7 @@ let mockEvidenceLogs: EvidenceRecord[] = [
 ];
 
 let mockImmuneStatus: ImmuneStatusResponse = {
-  architecture: "KAVACH v3.0 (CM400x Native-XDP + STM32H753XIH6 2-State Fail-Open)",
+  architecture: "KAVACH v1.0 (CM400x Native-XDP + STM32H753XIH6 2-State Fail-Open)",
   nodes: {
     node_1: {
       node_id: "node-1",
@@ -505,7 +505,7 @@ let mockImmuneStatus: ImmuneStatusResponse = {
       relay_coil_state: true,
       local_alarm_active: false,
       time_since_last_heartbeat_sec: 1,
-      distilled_model_version: "v3.0-efsm-byt5",
+      distilled_model_version: "v1.0-efsm-byt5",
       evidence_records_count: mockEvidenceLogs.length,
       honeypot_redirection_active: true,
       is_dead_man_tripped: false,
@@ -536,7 +536,7 @@ let mockImmuneStatus: ImmuneStatusResponse = {
       sentinel_trusted: true,
       relay_coil_state: true,
       time_since_last_heartbeat_sec: 2,
-      distilled_model_version: "v3.0-efsm-byt5",
+      distilled_model_version: "v1.0-efsm-byt5",
       evidence_records_count: 3,
       honeypot_redirection_active: false,
       current_sensor_ma: 392,
@@ -617,7 +617,7 @@ export const mockStore = {
   login(username: string): LoginResponse {
     const clean = username.trim() || "admin";
     return {
-      token: `kavach-v3-demo-token-${clean}`,
+      token: `kavach-v1-demo-token-${clean}`,
       token_type: "bearer",
       user: {
         id: "usr-01",
